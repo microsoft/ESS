@@ -3,7 +3,7 @@
 Use this Power BI solution to understand adoption, conversation outcomes, employee feedback, topics, business impact, and improvement opportunities for Microsoft Copilot Studio Employee Self-Service agents.
 
 > [!IMPORTANT]
-> **Use the complete validated V23.2 package:** [download `ESS-039417f-optional-fixes-V23.2.zip`](https://github.com/microsoft/ESS/releases/download/dataverse-v23.2/ESS-039417f-optional-fixes-V23.2.zip), select **Extract All**, and keep the extracted folder structure intact. Do not download or run an individual `.cmd`, `.py`, or `.pbit` file from GitHub. The templates and Python modules were tested together. Use **Python 3.10 through 3.14**; Python 3.15 is not yet supported by the required NumPy and ONNX Runtime libraries.
+> **Use the complete validated V23.2.1 package:** [download `ESS-039417f-optional-fixes-V23.2.1.zip`](https://github.com/microsoft/ESS/releases/download/dataverse-v23.2.1/ESS-039417f-optional-fixes-V23.2.1.zip), select **Extract All**, and keep the extracted folder structure intact. Do not download or run an individual `.cmd`, `.py`, or `.pbit` file from GitHub. The templates and Python modules were tested together. Use **Python 3.10 through 3.14**; Python 3.15 is not yet supported by the required NumPy and ONNX Runtime libraries.
 
 ![Animated preview of the ESS Adoption Intelligence dashboard](./images/dashboard-preview.gif)
 
@@ -18,7 +18,7 @@ Preview resources:
 
 Before running a launcher:
 
-1. [Download the complete V23.2 ZIP](https://github.com/microsoft/ESS/releases/download/dataverse-v23.2/ESS-039417f-optional-fixes-V23.2.zip) and select **Extract All**. Do not run files from inside the ZIP.
+1. [Download the complete V23.2.1 ZIP](https://github.com/microsoft/ESS/releases/download/dataverse-v23.2.1/ESS-039417f-optional-fixes-V23.2.1.zip) and select **Extract All**. Do not run files from inside the ZIP.
 2. Ask a Power Platform administrator to assign the report account **Bot Transcript Viewer** and **ESS Power BI Transcript Reader** in the environment that hosts the agent. An equivalent custom role must provide organization-level Read on `conversationtranscript` and `systemuser`. **Environment Maker is not sufficient; System Administrator is not required.**
 3. In [Power Apps](https://make.powerapps.com), select that environment, open **Developer resources**, and copy the **Environment URL**.
 4. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/). Install [Python 3.14](https://www.python.org/downloads/windows/) with **Add python.exe to PATH** when using the guided setup or optional preparation tools. Python 3.10 through 3.14 is supported; 3.15 is not.
@@ -119,7 +119,7 @@ The complete corrected V23 ZIP contains these report artifacts:
 
 V22 and V21 are retained unchanged for comparison and rollback.
 
-**Validation:** 235 Python regression tests run successfully, with one expected skip when the optional standalone Power Query runtime is unavailable. The real bundled local ONNX model passed multilingual inference and hash validation, all 29 Python files pass a Python 3.10 grammar check, and offline builds cover the baseline, grouped semantic review, human-approved mappings, and eligible Desktop and Service enhancements. Customer testing recovered 625 approved mappings and reduced **Other / Uncategorized** from 671 to 103 conversations (84.7%) in the refreshed report. Authorized runtime QA previously completed clean Power BI Desktop and Service refreshes using the validated least-privilege roles. See [`QA-V23.json`](./QA-V23.json) for provenance and validation evidence.
+**Validation:** 236 Python regression tests run successfully, with one expected skip when the optional standalone Power Query runtime is unavailable. The real bundled local ONNX model passed multilingual inference and hash validation, all 29 Python files pass a Python 3.10 grammar check, and offline builds cover the baseline, grouped semantic review, human-approved mappings, visual-interaction integrity, and eligible Desktop and Service enhancements. Customer testing recovered 625 approved mappings and reduced **Other / Uncategorized** from 671 to 103 conversations (84.7%) in the refreshed report. Authorized runtime QA previously completed clean Power BI Desktop and Service refreshes using the validated least-privilege roles. See [`QA-V23.json`](./QA-V23.json) for provenance and validation evidence.
 
 The tuner and builders share one integrity-payload contract that accepts value-preserving spreadsheet score formatting while retaining the original signed evidence. Changed numeric values and evidence remain rejected. Follow the [grouped semantic review and recovery steps](./TOPIC-TUNER.md#grouped-semantic-review), verify the applied mapping count, and refresh the generated Topics report.
 
