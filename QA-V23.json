@@ -1,6 +1,6 @@
 {
   "packageVersion": "V23.2.1",
-  "releaseStatus": "V23.2.1 visual-interaction hotfix candidate pending customer bookmark confirmation",
+  "releaseStatus": "Validated stable V23.2.1 visual-interaction hotfix release",
   "visualInteractionRepair": {
     "date": "2026-11-13",
     "powerBiDesktopVersion": "2.151.1182.0 (February 2026)",
@@ -12,7 +12,10 @@
     "v21V22Unchanged": true,
     "testsRun": 236,
     "optionalPqtestSkipped": 1,
-    "customerDesktopConfirmationPending": true
+    "customerDesktopConfirmationPending": false,
+    "customerDesktopConfirmationReceived": true,
+    "stablePromotionDate": "2026-12-14",
+    "previousStableReleaseRetained": "dataverse-v23.2"
   },
   "groupedReviewRepair": {
     "date": "2026-11-11",
@@ -124,7 +127,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "BD03B5E07F7336898A8EF92B0380F441FAFE5A32327468C95BDAC51C44BC270A"
+      "sha256": "01FD4D7AA748E204DB070CB5D06158EDF48973AC180286B94C7962D62EFA187B"
     },
     {
       "path": "SETUP-CSV-Download.md",
@@ -132,7 +135,7 @@
     },
     {
       "path": "SETUP-Dataverse.md",
-      "sha256": "EFA2B9DDBDB51D980C3E726A358423D4D44053C169AFAF66466FE83D9B623AD1"
+      "sha256": "39EC50DDAE0FF1277FAF8C5A5FB5E86E4D628F41AB5CBA796983A39B747D7316"
     },
     {
       "path": "SETUP-Fabric.md",
@@ -188,7 +191,7 @@
     },
     {
       "path": "TOPIC-TUNER.md",
-      "sha256": "8DE8217688F06C0262375FF0C09E3FC9365A9EC5DEF6C06513BA4970B977B246"
+      "sha256": "977FFE885507770F8A67EEACC262AD2B7C3723C0BFC56D94C190E035147E9F30"
     }
   ],
   "addedFiles": [
@@ -215,7 +218,7 @@
     },
     {
       "path": "tools\\build_v23_release_package.py",
-      "sha256": "6F7505AFFF9568827C7437F2D2B3074F4C7FDECDF561B76FD682E38BF05774AF"
+      "sha256": "F53F1625174E9BCFE68363F6DAB9CD965C3B4766D4556CC2216CA568B355EA08"
     },
     {
       "path": "tools\\local_semantic_topic_classifier.py",
